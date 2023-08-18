@@ -7,4 +7,6 @@ Buscar en [Google](www.google.com)
 
 <ing src="https://upload.wikimedia.org/wikipedia/commons/1/12/Dinoflagellate_lumincescence_2.jpg" with=480>
 
-(Créditp de la imagen: CC Wikimedia)
+
+(Crédito de la imagen: CC Wikimedia)
+
