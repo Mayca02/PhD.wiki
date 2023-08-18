@@ -5,8 +5,8 @@ Welcome to the PhD wiki!
 Buscar en [Google](www.google.com)
 
 
-<ing src="https://upload.wikimedia.org/wikipedia/commons/1/12/Dinoflagellate_lumincescence_2.jpg" with=480>
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Dinoflagellate_lumincescence_2.jpg" with=480>
 
 
-(Crédito de la imagen: CC Wikimedia)
+(Crédito de la imagen: CC Wikimedia Commons)
 
